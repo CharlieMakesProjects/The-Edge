@@ -1280,9 +1280,9 @@
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
       "sector": "Semiconductors",
-      "price": 646.95,
-      "pe": 8.0155,
-      "pe_vs_peers_pct": 77.2,
+      "price": 690.46,
+      "pe": 10.3486,
+      "pe_vs_peers_pct": 73.2,
       "revenue_growth_ttm": 256.33,
       "eps_growth_ttm": 878.77,
       "analyst_buy_pct": 93.0,
@@ -1294,9 +1294,9 @@
         "strong_sell": 0,
         "total": 57
       },
-      "rsi14": 35.2,
-      "ema50": 810.68,
-      "score": 0.947,
+      "rsi14": 25.7,
+      "ema50": 805.98,
+      "score": 0.9261,
       "thesis": {
         "why": "Nvidia's largest HBM memory supplier. Despite triple-digit expected revenue growth, trades at a discount to semiconductor peers on a forward-earnings basis. Fiscal earnings beats have repeatedly acted as re-rating triggers.",
         "catalyst": "Every new Nvidia GPU generation requires exponentially more HBM. Operating leverage means profits soar faster than revenue. AI memory supercycle is just beginning and the market hasn't priced it as structural.",
@@ -1305,11 +1305,39 @@
       }
     },
     {
+      "symbol": "CLSK",
+      "name": "CleanSpark, Inc.",
+      "sector": "Technology",
+      "price": 5.1,
+      "pe": 3.6454,
+      "pe_vs_peers_pct": 90.9,
+      "revenue_growth_ttm": 7.49,
+      "eps_growth_ttm": null,
+      "analyst_buy_pct": 95.5,
+      "analyst_counts": {
+        "strong_buy": 5,
+        "buy": 16,
+        "hold": 1,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 22
+      },
+      "rsi14": 14.2,
+      "ema50": 8.0,
+      "score": 0.7937,
+      "thesis": {
+        "why": "Trades below major bitcoin-mining peers despite strong unit economics. Vertically integrates its own power infrastructure \u2014 structurally lower electricity costs vs peers. Less debt, improving margins.",
+        "catalyst": "Green energy model attracts ESG institutional capital. As BTC mining competition intensifies, low-cost operators compound their advantage.",
+        "source_url": "https://www.mexc.com/news/417069",
+        "source_label": "Analyst coverage"
+      }
+    },
+    {
       "symbol": "WELL",
       "name": "Welltower Inc.",
       "sector": "Real Estate",
-      "price": 249.69,
-      "pe": 107.7148,
+      "price": 245.35,
+      "pe": 108.1007,
       "pe_vs_peers_pct": null,
       "revenue_growth_ttm": 39.22,
       "eps_growth_ttm": 57.21,
@@ -1322,39 +1350,16 @@
         "strong_sell": 0,
         "total": 28
       },
-      "rsi14": 46.3,
-      "ema50": 239.92,
+      "rsi14": 55.3,
+      "ema50": 240.44,
       "score": 0.7879,
-      "thesis": null
-    },
-    {
-      "symbol": "CTRE",
-      "name": "CareTrust REIT, Inc.",
-      "sector": "Real Estate",
-      "price": 38.49,
-      "pe": 27.941,
-      "pe_vs_peers_pct": 64.0,
-      "revenue_growth_ttm": 53.03,
-      "eps_growth_ttm": 32.2,
-      "analyst_buy_pct": 85.0,
-      "analyst_counts": {
-        "strong_buy": 5,
-        "buy": 12,
-        "hold": 3,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 20
-      },
-      "rsi14": 48.7,
-      "ema50": 37.58,
-      "score": 0.7378,
       "thesis": null
     },
     {
       "symbol": "RKLB",
       "name": "Rocket Lab Corp",
       "sector": "Aerospace & Defense",
-      "price": 50.88,
+      "price": 54.27,
       "pe": null,
       "pe_vs_peers_pct": null,
       "revenue_growth_ttm": 59.03,
@@ -1368,46 +1373,18 @@
         "strong_sell": 0,
         "total": 30
       },
-      "rsi14": 23.3,
-      "ema50": 57.09,
+      "rsi14": 20.9,
+      "ema50": 56.99,
       "score": 0.7229,
       "thesis": null
-    },
-    {
-      "symbol": "CLSK",
-      "name": "CleanSpark, Inc.",
-      "sector": "Technology",
-      "price": 5.15,
-      "pe": 3.7025,
-      "pe_vs_peers_pct": 58.1,
-      "revenue_growth_ttm": 7.49,
-      "eps_growth_ttm": null,
-      "analyst_buy_pct": 95.5,
-      "analyst_counts": {
-        "strong_buy": 5,
-        "buy": 16,
-        "hold": 1,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 22
-      },
-      "rsi14": 27.0,
-      "ema50": 8.12,
-      "score": 0.6944,
-      "thesis": {
-        "why": "Trades below major bitcoin-mining peers despite strong unit economics. Vertically integrates its own power infrastructure \u2014 structurally lower electricity costs vs peers. Less debt, improving margins.",
-        "catalyst": "Green energy model attracts ESG institutional capital. As BTC mining competition intensifies, low-cost operators compound their advantage.",
-        "source_url": "https://www.mexc.com/news/417069",
-        "source_label": "Analyst coverage"
-      }
     },
     {
       "symbol": "CEG",
       "name": "Constellation Energy Corp",
       "sector": "Utilities",
-      "price": 238.1,
-      "pe": 18.9305,
-      "pe_vs_peers_pct": 8.5,
+      "price": 239.7,
+      "pe": 19.1574,
+      "pe_vs_peers_pct": 7.0,
       "revenue_growth_ttm": 37.88,
       "eps_growth_ttm": 43.01,
       "analyst_buy_pct": 86.2,
@@ -1419,9 +1396,32 @@
         "strong_sell": 0,
         "total": 29
       },
-      "rsi14": 29.9,
-      "ema50": 261.95,
+      "rsi14": 25.8,
+      "ema50": 261.12,
       "score": 0.6926,
+      "thesis": null
+    },
+    {
+      "symbol": "AVAV",
+      "name": "AeroVironment, Inc.",
+      "sector": "Aerospace & Defense",
+      "price": 100.26,
+      "pe": null,
+      "pe_vs_peers_pct": null,
+      "revenue_growth_ttm": 84.44,
+      "eps_growth_ttm": null,
+      "analyst_buy_pct": 80.6,
+      "analyst_counts": {
+        "strong_buy": 11,
+        "buy": 14,
+        "hold": 6,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 31
+      },
+      "rsi14": 19.3,
+      "ema50": 118.19,
+      "score": 0.6786,
       "thesis": null
     }
   ],
