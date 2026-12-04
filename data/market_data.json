@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T21:16:08Z",
+  "last_updated": "2026-12-04T10:52:50Z",
   "market": {
     "SPY": {
       "price": 739.18,
@@ -44,9 +44,9 @@
       "name": "Apple"
     },
     "NVDA": {
-      "price": 150.49,
-      "change": -1.23,
-      "pct": -0.8107,
+      "price": 150.57,
+      "change": -1.15,
+      "pct": -0.758,
       "high": 152.33,
       "low": 146.1,
       "open": 146.17,
@@ -146,9 +146,9 @@
       "name": "Bloom Energy"
     },
     "CEG": {
-      "price": 263.552,
-      "change": 2.412,
-      "pct": 0.9236,
+      "price": 263.5,
+      "change": 2.36,
+      "pct": 0.9037,
       "high": 269.375,
       "low": 257.25,
       "open": 257.25,
@@ -228,26 +228,31 @@
   },
   "crypto": {
     "BTC": {
-      "price": 52074,
-      "change_24h": -12.41,
-      "market_cap": 1048511877269.324
+      "price": 51362,
+      "change_24h": -3.25,
+      "market_cap": 1033293000947.0385
     },
     "ETH": {
-      "price": 1604.26,
-      "change_24h": -3.85,
-      "market_cap": 196219589023.97052
+      "price": 1569.27,
+      "change_24h": 2.76,
+      "market_cap": 191886090264.14664
     },
     "XRP": {
-      "price": 0.852699,
-      "change_24h": -8.95,
-      "market_cap": 54164332470.104294
+      "price": 0.817673,
+      "change_24h": -7.29,
+      "market_cap": 51937048569.06407
     },
-    "total_market_cap": 1898333574436.3008
+    "total_market_cap": 1838744094730.4548
   },
   "fear_greed": {
-    "value": 13,
+    "value": 6,
     "classification": "Extreme Fear",
     "history": [
+      {
+        "value": 6,
+        "classification": "Extreme Fear",
+        "date": "2026-12-04"
+      },
       {
         "value": 13,
         "classification": "Extreme Fear",
@@ -392,11 +397,6 @@
         "value": 50,
         "classification": "Neutral",
         "date": "2026-11-05"
-      },
-      {
-        "value": 34,
-        "classification": "Fear",
-        "date": "2026-11-04"
       }
     ]
   },
@@ -1126,7 +1126,7 @@
     },
     "CEG": {
       "name": "Constellation Energy",
-      "current_price": 263.552,
+      "current_price": 263.5,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 6,
@@ -1171,7 +1171,7 @@
     },
     "NVDA": {
       "name": "NVIDIA",
-      "current_price": 150.49,
+      "current_price": 150.57,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 21,
