@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T06:55:17Z",
+  "last_updated": "2026-12-11T11:14:45Z",
   "market": {
     "SPY": {
       "price": 703.5,
@@ -228,21 +228,21 @@
   },
   "crypto": {
     "BTC": {
-      "price": 46891,
-      "change_24h": -3.79,
-      "market_cap": 943582878999.4238
+      "price": 46826,
+      "change_24h": -2.81,
+      "market_cap": 941641628545.083
     },
     "ETH": {
-      "price": 1451.1,
-      "change_24h": -2.33,
-      "market_cap": 177469130482.7648
+      "price": 1461.09,
+      "change_24h": -0.86,
+      "market_cap": 178576227789.46375
     },
     "XRP": {
-      "price": 0.78411,
-      "change_24h": -3.88,
-      "market_cap": 49991506418.92195
+      "price": 0.779269,
+      "change_24h": -2.81,
+      "market_cap": 49654193767.989845
     },
-    "total_market_cap": 1738272187516.175
+    "total_market_cap": 1712379947170.1165
   },
   "fear_greed": {
     "value": 5,
