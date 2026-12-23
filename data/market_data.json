@@ -1,248 +1,248 @@
 {
-  "last_updated": "2026-12-23T01:52:02Z",
+  "last_updated": "2026-12-23T19:47:16Z",
   "market": {
     "SPY": {
-      "price": 728.7,
-      "change": -2.78,
-      "pct": -0.3801,
-      "high": 729.06,
-      "low": 724.55,
-      "open": 728.9,
-      "prev_close": 731.48,
+      "price": 732.79,
+      "change": 4.09,
+      "pct": 0.5613,
+      "high": 733.07,
+      "low": 726.94,
+      "open": 728.94,
+      "prev_close": 728.7,
       "name": "S&P 500"
     },
     "QQQ": {
-      "price": 669.19,
-      "change": -8.8,
-      "pct": -1.298,
-      "high": 670.27,
-      "low": 663.36,
-      "open": 670.2,
-      "prev_close": 677.99,
+      "price": 674.97,
+      "change": 5.78,
+      "pct": 0.8637,
+      "high": 675.2,
+      "low": 666.39,
+      "open": 668.44,
+      "prev_close": 669.19,
       "name": "Nasdaq-100"
     },
     "DIA": {
-      "price": 497.12,
-      "change": -0.26,
-      "pct": -0.0523,
-      "high": 498.32,
-      "low": 495.155,
-      "open": 497.93,
-      "prev_close": 497.38,
+      "price": 499.53,
+      "change": 2.41,
+      "pct": 0.4848,
+      "high": 499.82,
+      "low": 497.175,
+      "open": 498.535,
+      "prev_close": 497.12,
       "name": "Dow Jones"
     }
   },
   "megacap": {
     "AAPL": {
-      "price": 341.54,
-      "change": -0.47,
-      "pct": -0.1374,
-      "high": 345.62,
-      "low": 340.72,
-      "open": 345.025,
-      "prev_close": 342.01,
+      "price": 342.86,
+      "change": 1.32,
+      "pct": 0.3865,
+      "high": 343.1079,
+      "low": 340.38,
+      "open": 342.09,
+      "prev_close": 341.54,
       "name": "Apple"
     },
     "NVDA": {
-      "price": 134.93,
-      "change": -6.51,
-      "pct": -4.6027,
-      "high": 136.45,
-      "low": 133.89,
-      "open": 134.895,
-      "prev_close": 141.44,
+      "price": 139.01,
+      "change": 4.08,
+      "pct": 3.0238,
+      "high": 139.63,
+      "low": 133.6065,
+      "open": 134.3175,
+      "prev_close": 134.93,
       "name": "NVIDIA"
     },
     "MSFT": {
-      "price": 458.91,
+      "price": 459.06,
       "change": 0.15,
       "pct": 0.0327,
-      "high": 462.65,
-      "low": 455.3501,
-      "open": 460.495,
-      "prev_close": 458.76,
+      "high": 460.3199,
+      "low": 454.6,
+      "open": 458.79,
+      "prev_close": 458.91,
       "name": "Microsoft"
     },
     "AMZN": {
-      "price": 272.83,
-      "change": 3.21,
-      "pct": 1.1906,
-      "high": 273.02,
-      "low": 269.88,
-      "open": 270.795,
-      "prev_close": 269.62,
+      "price": 272.25,
+      "change": -0.58,
+      "pct": -0.2126,
+      "high": 273.2,
+      "low": 270.01,
+      "open": 273.1125,
+      "prev_close": 272.83,
       "name": "Amazon"
     },
     "GOOGL": {
-      "price": 289.92,
-      "change": -0.24,
-      "pct": -0.0827,
-      "high": 290.17,
-      "low": 286.7172,
-      "open": 287.635,
-      "prev_close": 290.16,
+      "price": 289.29,
+      "change": -0.63,
+      "pct": -0.2173,
+      "high": 290.735,
+      "low": 286.89,
+      "open": 290.735,
+      "prev_close": 289.92,
       "name": "Alphabet"
     },
     "META": {
-      "price": 732.04,
-      "change": 9.55,
-      "pct": 1.3218,
-      "high": 735.86,
-      "low": 725.0801,
-      "open": 729.97,
-      "prev_close": 722.49,
+      "price": 731.02,
+      "change": -1.02,
+      "pct": -0.1393,
+      "high": 737,
+      "low": 722.76,
+      "open": 733.975,
+      "prev_close": 732.04,
       "name": "Meta Platforms"
     },
     "AVGO": {
-      "price": 388.94,
-      "change": -10.85,
-      "pct": -2.7139,
-      "high": 389.69,
-      "low": 378.66,
-      "open": 385.095,
-      "prev_close": 399.79,
+      "price": 396.07,
+      "change": 7.13,
+      "pct": 1.8332,
+      "high": 398.02,
+      "low": 384,
+      "open": 385.26,
+      "prev_close": 388.94,
       "name": "Broadcom"
     },
     "TSLA": {
-      "price": 392.16,
-      "change": 0.62,
-      "pct": 0.1583,
-      "high": 393.13,
-      "low": 382.68,
-      "open": 387.29,
-      "prev_close": 391.54,
+      "price": 394.4,
+      "change": 2.24,
+      "pct": 0.5712,
+      "high": 394.9,
+      "low": 385.16,
+      "open": 391.0275,
+      "prev_close": 392.16,
       "name": "Tesla"
     }
   },
   "watchlist": {
     "CRWV": {
-      "price": 52.27,
-      "change": -2.59,
-      "pct": -4.7211,
-      "high": 53.69,
-      "low": 51.05,
-      "open": 53,
-      "prev_close": 54.86,
+      "price": 55.89,
+      "change": 3.62,
+      "pct": 6.9256,
+      "high": 56.08,
+      "low": 50.88,
+      "open": 52.115,
+      "prev_close": 52.27,
       "name": "CoreWeave"
     },
     "RIOT": {
-      "price": 17.24,
-      "change": -0.31,
-      "pct": -1.7664,
-      "high": 17.27,
-      "low": 16.735,
-      "open": 17.15,
-      "prev_close": 17.55,
+      "price": 17.67,
+      "change": 0.43,
+      "pct": 2.4942,
+      "high": 17.7287,
+      "low": 16.9,
+      "open": 17.1,
+      "prev_close": 17.24,
       "name": "Riot Platforms"
     },
     "BE": {
-      "price": 207.01,
-      "change": -3.71,
-      "pct": -1.7606,
-      "high": 207.22,
-      "low": 197.44,
-      "open": 201.42,
-      "prev_close": 210.72,
+      "price": 214.28,
+      "change": 7.27,
+      "pct": 3.5119,
+      "high": 217.2,
+      "low": 201.08,
+      "open": 204.9,
+      "prev_close": 207.01,
       "name": "Bloom Energy"
     },
     "CEG": {
-      "price": 279.81,
-      "change": -0.92,
-      "pct": -0.3277,
-      "high": 281.95,
-      "low": 276.51,
-      "open": 276.51,
-      "prev_close": 280.73,
+      "price": 281.78,
+      "change": 1.97,
+      "pct": 0.704,
+      "high": 283.53,
+      "low": 277.72,
+      "open": 280.075,
+      "prev_close": 279.81,
       "name": "Constellation Energy"
     },
     "CCJ": {
-      "price": 66.69,
-      "change": -0.69,
-      "pct": -1.024,
-      "high": 68.125,
-      "low": 65.91,
-      "open": 66.11,
-      "prev_close": 67.38,
+      "price": 67.85,
+      "change": 1.16,
+      "pct": 1.7394,
+      "high": 68.31,
+      "low": 66.25,
+      "open": 66.695,
+      "prev_close": 66.69,
       "name": "Cameco"
     },
     "RKLB": {
-      "price": 56.24,
-      "change": -4.88,
-      "pct": -7.9843,
-      "high": 60.6,
-      "low": 56.06,
-      "open": 59.825,
-      "prev_close": 61.12,
+      "price": 57.02,
+      "change": 0.78,
+      "pct": 1.3869,
+      "high": 58.47,
+      "low": 55.77,
+      "open": 56.21,
+      "prev_close": 56.24,
       "name": "Rocket Lab"
     },
     "MU": {
-      "price": 773.915,
-      "change": -26.085,
-      "pct": -3.2606,
-      "high": 777.4,
-      "low": 747.85,
-      "open": 758.28,
-      "prev_close": 800,
+      "price": 769.16,
+      "change": -4.755,
+      "pct": -0.6144,
+      "high": 778.65,
+      "low": 755.5,
+      "open": 766.075,
+      "prev_close": 773.915,
       "name": "Micron Technology"
     },
     "CLSK": {
-      "price": 4.78,
-      "change": -0.33,
-      "pct": -6.4579,
-      "high": 5.005,
-      "low": 4.64,
-      "open": 4.97,
-      "prev_close": 5.11,
+      "price": 4.95,
+      "change": 0.17,
+      "pct": 3.5565,
+      "high": 4.965,
+      "low": 4.67,
+      "open": 4.75,
+      "prev_close": 4.78,
       "name": "CleanSpark"
     },
     "OPFI": {
-      "price": 5.39,
-      "change": -0.18,
-      "pct": -3.2316,
-      "high": 5.565,
-      "low": 5.31,
-      "open": 5.54,
-      "prev_close": 5.57,
+      "price": 5.45,
+      "change": 0.06,
+      "pct": 1.1132,
+      "high": 5.46,
+      "low": 5.3193,
+      "open": 5.38,
+      "prev_close": 5.39,
       "name": "OppFi"
     },
     "TJX": {
-      "price": 137.51,
-      "change": 1.18,
-      "pct": 0.8655,
-      "high": 138.37,
-      "low": 136.185,
-      "open": 137.86,
-      "prev_close": 136.33,
+      "price": 138.64,
+      "change": 1.13,
+      "pct": 0.8218,
+      "high": 138.835,
+      "low": 137.33,
+      "open": 138.35,
+      "prev_close": 137.51,
       "name": "TJX Companies"
     },
     "CTRE": {
-      "price": 39.25,
-      "change": 0.49,
-      "pct": 1.2642,
-      "high": 39.515,
-      "low": 38.91,
-      "open": 39.02,
-      "prev_close": 38.76,
+      "price": 39.6,
+      "change": 0.35,
+      "pct": 0.8917,
+      "high": 39.62,
+      "low": 39.02,
+      "open": 39.405,
+      "prev_close": 39.25,
       "name": "CareTrust REIT"
     }
   },
   "crypto": {
     "BTC": {
-      "price": 47143,
-      "change_24h": 4.78,
-      "market_cap": 948543361634.8307
+      "price": 47070,
+      "change_24h": 4.0,
+      "market_cap": 947366376682.6611
     },
     "ETH": {
-      "price": 1518.69,
-      "change_24h": 2.25,
-      "market_cap": 185735682107.73868
+      "price": 1514.45,
+      "change_24h": 2.55,
+      "market_cap": 185240702620.20822
     },
     "XRP": {
-      "price": 0.766586,
-      "change_24h": 1.87,
-      "market_cap": 48856915729.774
+      "price": 0.772343,
+      "change_24h": 4.26,
+      "market_cap": 49253668228.627846
     },
-    "total_market_cap": 1756364561183.2502
+    "total_market_cap": 1758006920541.2515
   },
   "fear_greed": {
     "value": 10,
@@ -1051,7 +1051,7 @@
   "analysts": {
     "CRWV": {
       "name": "CoreWeave",
-      "current_price": 52.27,
+      "current_price": 55.89,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 11,
@@ -1066,7 +1066,7 @@
     },
     "RIOT": {
       "name": "Riot Platforms",
-      "current_price": 17.24,
+      "current_price": 17.67,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 7,
@@ -1081,7 +1081,7 @@
     },
     "BE": {
       "name": "Bloom Energy",
-      "current_price": 207.01,
+      "current_price": 214.28,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 7,
@@ -1096,7 +1096,7 @@
     },
     "MU": {
       "name": "Micron Technology",
-      "current_price": 773.915,
+      "current_price": 769.16,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 18,
@@ -1111,7 +1111,7 @@
     },
     "CLSK": {
       "name": "CleanSpark",
-      "current_price": 4.78,
+      "current_price": 4.95,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 5,
@@ -1126,7 +1126,7 @@
     },
     "CEG": {
       "name": "Constellation Energy",
-      "current_price": 279.81,
+      "current_price": 281.45,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 6,
@@ -1141,7 +1141,7 @@
     },
     "CCJ": {
       "name": "Cameco",
-      "current_price": 66.69,
+      "current_price": 67.82,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 7,
@@ -1156,7 +1156,7 @@
     },
     "AAPL": {
       "name": "Apple",
-      "current_price": 341.54,
+      "current_price": 342.75,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 12,
@@ -1171,7 +1171,7 @@
     },
     "NVDA": {
       "name": "NVIDIA",
-      "current_price": 134.93,
+      "current_price": 139.04,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 21,
@@ -1186,7 +1186,7 @@
     },
     "MSFT": {
       "name": "Microsoft",
-      "current_price": 458.91,
+      "current_price": 459.06,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 22,
@@ -1201,7 +1201,7 @@
     },
     "AMZN": {
       "name": "Amazon",
-      "current_price": 272.83,
+      "current_price": 272.27,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 19,
@@ -1216,7 +1216,7 @@
     },
     "GOOGL": {
       "name": "Alphabet",
-      "current_price": 289.92,
+      "current_price": 289.32,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 20,
@@ -1231,7 +1231,7 @@
     },
     "META": {
       "name": "Meta Platforms",
-      "current_price": 732.04,
+      "current_price": 731.08,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 20,
@@ -1246,7 +1246,7 @@
     },
     "AVGO": {
       "name": "Broadcom",
-      "current_price": 388.94,
+      "current_price": 396.07,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 17,
@@ -1261,7 +1261,7 @@
     },
     "TSLA": {
       "name": "Tesla",
-      "current_price": 392.16,
+      "current_price": 394.35,
       "ratings": {
         "period": "2026-12-01",
         "strong_buy": 9,
