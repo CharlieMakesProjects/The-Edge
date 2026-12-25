@@ -1278,11 +1278,11 @@
   "hidden_gems": [
     {
       "symbol": "MU",
-      "name": "Micron Technology, Inc.",
+      "name": "Micron Technology, Inc",
       "sector": "Semiconductors",
-      "price": 800,
-      "pe": 12.1563,
-      "pe_vs_peers_pct": 69.0,
+      "price": 760.23,
+      "pe": 10.2598,
+      "pe_vs_peers_pct": 74.3,
       "revenue_growth_ttm": 256.33,
       "eps_growth_ttm": 878.77,
       "analyst_buy_pct": 91.2,
@@ -1294,9 +1294,9 @@
         "strong_sell": 0,
         "total": 57
       },
-      "rsi14": 63.6,
-      "ema50": 782.19,
-      "score": 0.9223,
+      "rsi14": 62.9,
+      "ema50": 780.12,
+      "score": 0.9451,
       "thesis": {
         "why": "Nvidia's largest HBM memory supplier. Despite triple-digit expected revenue growth, trades at a discount to semiconductor peers on a forward-earnings basis. Fiscal earnings beats have repeatedly acted as re-rating triggers.",
         "catalyst": "Every new Nvidia GPU generation requires exponentially more HBM. Operating leverage means profits soar faster than revenue. AI memory supercycle is just beginning and the market hasn't priced it as structural.",
@@ -1308,8 +1308,8 @@
       "symbol": "WELL",
       "name": "Welltower Inc.",
       "sector": "Real Estate",
-      "price": 255.56,
-      "pe": 114.9872,
+      "price": 266.77,
+      "pe": 119.759,
       "pe_vs_peers_pct": null,
       "revenue_growth_ttm": 39.22,
       "eps_growth_ttm": 57.21,
@@ -1322,8 +1322,8 @@
         "strong_sell": 0,
         "total": 28
       },
-      "rsi14": 65.9,
-      "ema50": 245.96,
+      "rsi14": 71.2,
+      "ema50": 248.9,
       "score": 0.7879,
       "thesis": null
     },
@@ -1331,7 +1331,7 @@
       "symbol": "RKLB",
       "name": "Rocket Lab Corp",
       "sector": "Aerospace & Defense",
-      "price": 61.12,
+      "price": 56.46,
       "pe": null,
       "pe_vs_peers_pct": null,
       "revenue_growth_ttm": 59.03,
@@ -1345,8 +1345,8 @@
         "strong_sell": 0,
         "total": 31
       },
-      "rsi14": 58.3,
-      "ema50": 57.02,
+      "rsi14": 53.4,
+      "ema50": 57.1,
       "score": 0.6786,
       "thesis": null
     },
@@ -1354,7 +1354,7 @@
       "symbol": "AVAV",
       "name": "AeroVironment, Inc.",
       "sector": "Aerospace & Defense",
-      "price": 143.27,
+      "price": 135.42,
       "pe": null,
       "pe_vs_peers_pct": null,
       "revenue_growth_ttm": 51.81,
@@ -1368,16 +1368,39 @@
         "strong_sell": 0,
         "total": 32
       },
-      "rsi14": 70.9,
-      "ema50": 120.01,
+      "rsi14": 71.1,
+      "ema50": 123.35,
       "score": 0.6775,
+      "thesis": null
+    },
+    {
+      "symbol": "CEG",
+      "name": "Constellation Energy Corp",
+      "sector": "Utilities",
+      "price": 280.7,
+      "pe": 22.5134,
+      "pe_vs_peers_pct": -10.6,
+      "revenue_growth_ttm": 37.88,
+      "eps_growth_ttm": 43.01,
+      "analyst_buy_pct": 82.8,
+      "analyst_counts": {
+        "strong_buy": 6,
+        "buy": 18,
+        "hold": 5,
+        "sell": 0,
+        "strong_sell": 0,
+        "total": 29
+      },
+      "rsi14": 72.9,
+      "ema50": 260.96,
+      "score": 0.6491,
       "thesis": null
     },
     {
       "symbol": "RIOT",
       "name": "Riot Platforms, Inc.",
       "sector": "Technology",
-      "price": 17.55,
+      "price": 17.65,
       "pe": null,
       "pe_vs_peers_pct": null,
       "revenue_growth_ttm": 6.05,
@@ -1391,32 +1414,9 @@
         "strong_sell": 0,
         "total": 28
       },
-      "rsi14": 48.1,
-      "ema50": 17.65,
+      "rsi14": 50.5,
+      "ema50": 17.63,
       "score": 0.6429,
-      "thesis": null
-    },
-    {
-      "symbol": "CTRE",
-      "name": "CareTrust REIT, Inc.",
-      "sector": "Real Estate",
-      "price": 38.76,
-      "pe": 27.3331,
-      "pe_vs_peers_pct": 71.5,
-      "revenue_growth_ttm": 43.61,
-      "eps_growth_ttm": 17.64,
-      "analyst_buy_pct": 80.0,
-      "analyst_counts": {
-        "strong_buy": 5,
-        "buy": 11,
-        "hold": 4,
-        "sell": 0,
-        "strong_sell": 0,
-        "total": 20
-      },
-      "rsi14": 59.6,
-      "ema50": 38.04,
-      "score": 0.6147,
       "thesis": null
     }
   ],
