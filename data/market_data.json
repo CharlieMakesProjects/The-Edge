@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T23:38:09Z",
+  "last_updated": "2026-12-29T04:04:52Z",
   "market": {
     "SPY": {
       "price": 738.58,
@@ -228,26 +228,31 @@
   },
   "crypto": {
     "BTC": {
-      "price": 48956,
-      "change_24h": -0.11,
-      "market_cap": 985130241848.8689
+      "price": 49075,
+      "change_24h": 1.13,
+      "market_cap": 987604800254.1606
     },
     "ETH": {
-      "price": 1570.31,
-      "change_24h": 0.08,
-      "market_cap": 192118135664.0171
+      "price": 1580.21,
+      "change_24h": 1.15,
+      "market_cap": 193333465996.67764
     },
     "XRP": {
-      "price": 0.771879,
-      "change_24h": -1.86,
-      "market_cap": 49207904380.17717
+      "price": 0.771288,
+      "change_24h": -1.35,
+      "market_cap": 49156953198.12584
     },
-    "total_market_cap": 1817817545225.5168
+    "total_market_cap": 1813249527650.2085
   },
   "fear_greed": {
-    "value": 13,
+    "value": 12,
     "classification": "Extreme Fear",
     "history": [
+      {
+        "value": 12,
+        "classification": "Extreme Fear",
+        "date": "2026-12-29"
+      },
       {
         "value": 13,
         "classification": "Extreme Fear",
@@ -392,11 +397,6 @@
         "value": 19,
         "classification": "Extreme Fear",
         "date": "2026-11-30"
-      },
-      {
-        "value": 11,
-        "classification": "Extreme Fear",
-        "date": "2026-11-29"
       }
     ]
   },
