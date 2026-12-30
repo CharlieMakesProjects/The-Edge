@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T21:02:50Z",
+  "last_updated": "2026-12-30T02:20:19Z",
   "market": {
     "SPY": {
       "price": 736.27,
@@ -136,9 +136,9 @@
       "name": "Riot Platforms"
     },
     "BE": {
-      "price": 208.54,
-      "change": -5.6,
-      "pct": -2.6151,
+      "price": 208.51,
+      "change": -5.63,
+      "pct": -2.6291,
       "high": 219.43,
       "low": 207.92,
       "open": 213,
@@ -156,9 +156,9 @@
       "name": "Constellation Energy"
     },
     "CCJ": {
-      "price": 66.31,
-      "change": -0.77,
-      "pct": -1.1479,
+      "price": 66.29,
+      "change": -0.79,
+      "pct": -1.1777,
       "high": 67.75,
       "low": 65.92,
       "open": 67,
@@ -196,9 +196,9 @@
       "name": "CleanSpark"
     },
     "OPFI": {
-      "price": 5.115,
-      "change": -0.265,
-      "pct": -4.9257,
+      "price": 5.12,
+      "change": -0.26,
+      "pct": -4.8327,
       "high": 5.42,
       "low": 5.07,
       "open": 5.41,
@@ -206,9 +206,9 @@
       "name": "OppFi"
     },
     "TJX": {
-      "price": 141.2,
-      "change": 0.46,
-      "pct": 0.3268,
+      "price": 141.18,
+      "change": 0.44,
+      "pct": 0.3126,
       "high": 141.515,
       "low": 140.29,
       "open": 140.87,
@@ -228,26 +228,31 @@
   },
   "crypto": {
     "BTC": {
-      "price": 47908,
-      "change_24h": -1.53,
-      "market_cap": 964111065060.9381
+      "price": 48231,
+      "change_24h": -1.01,
+      "market_cap": 970469585961.3099
     },
     "ETH": {
-      "price": 1533.63,
-      "change_24h": -1.37,
-      "market_cap": 187634477423.6153
+      "price": 1542.18,
+      "change_24h": -1.56,
+      "market_cap": 188681072791.71313
     },
     "XRP": {
-      "price": 0.74667,
-      "change_24h": -2.31,
-      "market_cap": 47621345979.0625
+      "price": 0.750599,
+      "change_24h": -2.04,
+      "market_cap": 47848123309.88199
     },
-    "total_market_cap": 1777357788643.744
+    "total_market_cap": 1787372255243.8196
   },
   "fear_greed": {
-    "value": 12,
+    "value": 10,
     "classification": "Extreme Fear",
     "history": [
+      {
+        "value": 10,
+        "classification": "Extreme Fear",
+        "date": "2026-12-30"
+      },
       {
         "value": 12,
         "classification": "Extreme Fear",
@@ -392,11 +397,6 @@
         "value": 12,
         "classification": "Extreme Fear",
         "date": "2026-12-01"
-      },
-      {
-        "value": 19,
-        "classification": "Extreme Fear",
-        "date": "2026-11-30"
       }
     ]
   },
